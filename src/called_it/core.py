@@ -13,7 +13,7 @@ HORIZON = 3
 MIN_PAPERS = 100
 TOP = 0.1
 FIRST_CUTOFF = 2009
-RIDGE = 1.0
+RIDGE = 10.0
 
 
 @dataclass(frozen=True)

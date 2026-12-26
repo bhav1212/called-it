@@ -39,3 +39,10 @@ Each ranks the candidates by one number, highest first. Ties go to the lower top
 ## A bet on the future
 
 After the test, every radar names 20 topics from cutoff 2025. That list can't be judged until 2028's papers are in.
+
+## Settled in development
+
+Added after running cutoffs 2009 to 2016 and before running any later one.
+
+- Regularisation strength 10. Every strength tried, from 0.01 to a million, gave 61 to 66 hits out of 100 on cutoffs 2012 to 2016, so the choice hardly matters.
+- 2024 shows no drop in papers (483,171, after 416,465 in 2023), so cutoff 2021 stays in the test.
