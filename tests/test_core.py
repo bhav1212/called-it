@@ -6,6 +6,7 @@ from called_it.core import (
     Counts,
     candidates,
     chance,
+    fit,
     growth,
     judge,
     load,
@@ -126,3 +127,17 @@ def test_load_adds_up_document_types(tmp_path):
     assert both.papers.tolist() == [[6, 8], [7, 0]]
     assert articles.papers.tolist() == [[5, 6], [7, 0]]
     assert both.names == ["One", "Two"]
+
+
+def test_no_small_step_improves_the_fitted_weights():
+    rng = np.random.default_rng(3)
+    x = rng.normal(size=(200, 2))
+    y = (x[:, 0] + rng.normal(size=200) > 1).astype(float)
+
+    def loss(weights):
+        score = weights[0] + x @ weights[1:]
+        return np.sum(np.logaddexp(0, score) - y * score) + 10 / 2 * np.sum(weights[1:] ** 2)
+
+    best = fit(x, y, ridge=10)
+    for step in np.vstack([np.eye(3), -np.eye(3)]) * 0.01:
+        assert loss(best) < loss(best + step)
