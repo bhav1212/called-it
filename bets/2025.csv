@@ -1,0 +1,121 @@
+radar,place,topic,name
+last year's growth,1,T14381,Cognitive Architectures and Artificial General Intelligence
+last year's growth,2,T11902,Intelligent Tutoring Systems and Adaptive Learning
+last year's growth,3,T13062,Cognitive Computing and Networks
+last year's growth,4,T10883,Ethics and Social Impacts of AI
+last year's growth,5,T13851,"Law, AI, and Intellectual Property"
+last year's growth,6,T12127,Software System Performance and Reliability
+last year's growth,7,T11714,Multimodal Machine Learning Applications
+last year's growth,8,T12391,Artificial Immune Systems Applications
+last year's growth,9,T14250,Energy and Environmental Systems
+last year's growth,10,T14339,Image Processing and 3D Reconstruction
+last year's growth,11,T13904,Artificial Intelligence Applications
+last year's growth,12,T13702,Machine Learning in Healthcare
+last year's growth,13,T13267,Advanced Theoretical and Applied Studies in Material Sciences and Geometry
+last year's growth,14,T10456,Multi-Agent Systems and Negotiation
+last year's growth,15,T10400,Network Security and Intrusion Detection
+last year's growth,16,T12357,Digital Media Forensic Detection
+last year's growth,17,T12002,"Computability, Logic, AI Algorithms"
+last year's growth,18,T10927,Access Control and Trust
+last year's growth,19,T14098,Energy Efficiency in Computing
+last year's growth,20,T12026,Explainable Artificial Intelligence (XAI)
+three-year growth,1,T13851,"Law, AI, and Intellectual Property"
+three-year growth,2,T13904,Artificial Intelligence Applications
+three-year growth,3,T14250,Energy and Environmental Systems
+three-year growth,4,T10883,Ethics and Social Impacts of AI
+three-year growth,5,T11714,Multimodal Machine Learning Applications
+three-year growth,6,T14381,Cognitive Architectures and Artificial General Intelligence
+three-year growth,7,T12127,Software System Performance and Reliability
+three-year growth,8,T14098,Energy Efficiency in Computing
+three-year growth,9,T11902,Intelligent Tutoring Systems and Adaptive Learning
+three-year growth,10,T12357,Digital Media Forensic Detection
+three-year growth,11,T10775,Generative Adversarial Networks and Image Synthesis
+three-year growth,12,T10028,Topic Modeling
+three-year growth,13,T10400,Network Security and Intrusion Detection
+three-year growth,14,T10764,Privacy-Preserving Technologies in Data
+three-year growth,15,T11644,Spam and Phishing Detection
+three-year growth,16,T11652,Imbalanced Data Classification Techniques
+three-year growth,17,T11689,Adversarial Robustness in Machine Learning
+three-year growth,18,T12702,Brain Tumor Detection and Classification
+three-year growth,19,T12026,Explainable Artificial Intelligence (XAI)
+three-year growth,20,T12205,Time Series Analysis and Forecasting
+acceleration,1,T13267,Advanced Theoretical and Applied Studies in Material Sciences and Geometry
+acceleration,2,T12391,Artificial Immune Systems Applications
+acceleration,3,T14381,Cognitive Architectures and Artificial General Intelligence
+acceleration,4,T13062,Cognitive Computing and Networks
+acceleration,5,T11902,Intelligent Tutoring Systems and Adaptive Learning
+acceleration,6,T11697,Numerical Methods and Algorithms
+acceleration,7,T14330,Library Science and Information Systems
+acceleration,8,T14339,Image Processing and 3D Reconstruction
+acceleration,9,T10456,Multi-Agent Systems and Negotiation
+acceleration,10,T12016,Web Data Mining and Analysis
+acceleration,11,T11937,Research Data Management Practices
+acceleration,12,T12923,Digital Image Processing Techniques
+acceleration,13,T13976,Web visibility and informetrics
+acceleration,14,T14025,Educational Technology and Assessment
+acceleration,15,T12389,Infrared Target Detection Methodologies
+acceleration,16,T12002,"Computability, Logic, AI Algorithms"
+acceleration,17,T10927,Access Control and Trust
+acceleration,18,T12879,Distributed Sensor Networks and Detection Algorithms
+acceleration,19,T10317,Advanced Database Systems and Queries
+acceleration,20,T12127,Software System Performance and Reliability
+biggest,1,T10036,Advanced Neural Network Applications
+biggest,2,T10028,Topic Modeling
+biggest,3,T10400,Network Security and Intrusion Detection
+biggest,4,T10270,Blockchain Technology Applications and Security
+biggest,5,T10883,Ethics and Social Impacts of AI
+biggest,6,T10764,Privacy-Preserving Technologies in Data
+biggest,7,T10664,Sentiment Analysis and Opinion Mining
+biggest,8,T10203,Recommender Systems and Techniques
+biggest,9,T10862,AI in cancer detection
+biggest,10,T10052,Medical Image Segmentation Techniques
+biggest,11,T11714,Multimodal Machine Learning Applications
+biggest,12,T10775,Generative Adversarial Networks and Image Synthesis
+biggest,13,T10273,IoT and Edge/Fog Computing
+biggest,14,T13681,Engineering and Information Technology
+biggest,15,T10689,Remote-Sensing Image Classification
+biggest,16,T10734,Information and Cyber Security
+biggest,17,T10667,Emotion and Mood Recognition
+biggest,18,T10462,Reinforcement Learning in Robotics
+biggest,19,T10101,Cloud Computing and Resource Management
+biggest,20,T11689,Adversarial Robustness in Machine Learning
+smallest,1,T13734,Advanced Computational Techniques and Applications
+smallest,2,T14353,Wireless Sensor Networks for Data Analysis
+smallest,3,T13523,"Mathematics, Computing, and Information Processing"
+smallest,4,T14074,Persona Design and Applications
+smallest,5,T10742,Peer-to-Peer Network Technologies
+smallest,6,T12423,Software Reliability and Analysis Research
+smallest,7,T13274,Expert finding and Q&A systems
+smallest,8,T14067,Cloud Computing and Remote Desktop Technologies
+smallest,9,T12391,Artificial Immune Systems Applications
+smallest,10,T12601,Web Applications and Data Management
+smallest,11,T12943,COVID-19 Digital Contact Tracing
+smallest,12,T12879,Distributed Sensor Networks and Detection Algorithms
+smallest,13,T11447,Blind Source Separation Techniques
+smallest,14,T14042,Technology and Security Systems
+smallest,15,T12805,Cognitive Science and Mapping
+smallest,16,T12923,Digital Image Processing Techniques
+smallest,17,T13197,Spreadsheets and End-User Computing
+smallest,18,T12203,Mobile Agent-Based Network Management
+smallest,19,T13267,Advanced Theoretical and Applied Studies in Material Sciences and Geometry
+smallest,20,T14319,Currency Recognition and Detection
+combined,1,T13851,"Law, AI, and Intellectual Property"
+combined,2,T14381,Cognitive Architectures and Artificial General Intelligence
+combined,3,T14250,Energy and Environmental Systems
+combined,4,T13904,Artificial Intelligence Applications
+combined,5,T10883,Ethics and Social Impacts of AI
+combined,6,T11902,Intelligent Tutoring Systems and Adaptive Learning
+combined,7,T11714,Multimodal Machine Learning Applications
+combined,8,T12127,Software System Performance and Reliability
+combined,9,T14098,Energy Efficiency in Computing
+combined,10,T13062,Cognitive Computing and Networks
+combined,11,T12357,Digital Media Forensic Detection
+combined,12,T14339,Image Processing and 3D Reconstruction
+combined,13,T11652,Imbalanced Data Classification Techniques
+combined,14,T13018,Seismology and Earthquake Studies
+combined,15,T10775,Generative Adversarial Networks and Image Synthesis
+combined,16,T13702,Machine Learning in Healthcare
+combined,17,T12205,Time Series Analysis and Forecasting
+combined,18,T11644,Spam and Phishing Detection
+combined,19,T10906,AI-based Problem Solving and Planning
+combined,20,T10400,Network Security and Intrusion Detection

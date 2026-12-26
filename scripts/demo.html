@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Called It: twenty bets, placed in the past</title>
+<link rel="canonical" href="https://bhaveshjain.com/called-it">
+<link rel="icon" href="https://bhaveshjain.com/favicon.svg">
+<meta name="description" content="Go back to 2017, bet on the 20 computing topics that will grow most, then see what happened. One simple rule gets 70 of 100 right.">
+<style>
+:root{--ink:#20241f;--dim:#5c645a;--bg:#eceee6;--card:#fff;--line:#cdd2c5;--next:#f1f2ec;--hit:#4338ca;--down:#c9520f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+main{max-width:1060px;margin:auto;padding:clamp(28px,6vw,72px) 20px 64px}
+h1{font-size:clamp(2.1rem,7vw,4rem);line-height:1.02;letter-spacing:-.035em;margin:0 0 18px;max-width:13ch}
+h2{font-size:1.5rem;letter-spacing:-.015em;line-height:1.2;margin:64px 0 10px}
+p{max-width:62ch;margin:0 0 16px}.dim{color:var(--dim)}
+a{color:inherit;text-underline-offset:3px}
+button,select{font:600 .95rem/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.go{background:var(--ink);border-color:var(--ink);color:#fff;padding:0 22px}
+button.link{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+:focus-visible,button.link:focus-visible{outline:3px solid var(--hit);outline-offset:2px}
+.set{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:end;margin:30px 0 22px}
+.set>*{display:grid;gap:6px;font-size:.92rem;color:var(--dim);border:0;padding:0;margin:0;min-width:0}
+.set legend{padding:0;margin-bottom:6px}
+.years{display:flex;gap:4px}
+.years button{padding:0 13px;font-variant-numeric:tabular-nums}
+.years button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.say{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;margin-bottom:18px;min-height:92px}
+.say h3{font-size:clamp(1.4rem,3.6vw,1.9rem);letter-spacing:-.02em;line-height:1.15;margin:0 0 4px}
+.say p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;list-style:none;margin:0;padding:0}
+.grid li{position:relative;background:var(--card);border-radius:8px;padding:12px 12px 10px;display:flex;flex-direction:column;min-width:0}
+.grid h4{font-size:.86rem;line-height:1.25;font-weight:600;margin:0 0 8px;min-height:3.75em;overflow-wrap:anywhere;hyphens:auto}
+.grid svg{display:block;width:100%;height:auto;margin-top:auto;touch-action:pan-y;overflow:visible}
+.foot{display:flex;justify-content:space-between;align-items:baseline;gap:6px;margin-top:8px;font-size:.8rem;color:var(--dim);min-height:1.7rem;font-variant-numeric:tabular-nums}
+.foot b{font-size:1.15rem;color:var(--ink);letter-spacing:-.02em}
+.foot span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:var(--c)}
+.tip{position:absolute;left:8px;bottom:12px;background:var(--ink);color:#fff;font-size:.76rem;line-height:1;padding:6px 8px;border-radius:4px;pointer-events:none;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+.missed{margin:22px 0 0}.missed h3{margin:0;font-size:1.05rem}
+.missed ul{list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:32px}
+.missed li{display:grid;grid-template-columns:3.6em 1fr auto;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:.92rem;break-inside:avoid;font-variant-numeric:tabular-nums}
+.missed b{font-weight:700}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600;padding:10px 0;font-size:.95rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums;width:100%}
+th,td{text-align:right;padding:7px 10px;border-top:1px solid var(--line);font-weight:400}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+thead th{color:var(--dim);border:0;vertical-align:bottom}
+#score{border-collapse:separate;border-spacing:3px;margin:18px 0 12px;table-layout:fixed}
+#score th,#score td{border:0;padding:0}#score tbody th{font-weight:600;line-height:1.2;padding-right:8px}
+#score col:first-child{width:36%}
+#score thead th{text-align:center;padding-bottom:4px}#score thead th:first-child{text-align:left}
+#score td button{width:100%;padding:0;border:0;border-radius:4px;font-variant-numeric:tabular-nums}
+#score td.all{text-align:center;font-weight:700;font-size:1.15rem}
+#score tr.luck>*{color:var(--dim);text-align:center;height:40px;font-weight:400}#score tr.luck th{text-align:left}#score tr.luck td.all{font-weight:400}
+.bet{columns:2;column-gap:36px;margin:20px 0;padding:0;list-style:none;counter-reset:n}
+.bet li{counter-increment:n;display:grid;grid-template-columns:2em 1fr;padding:8px 0;border-top:1px solid var(--line);break-inside:avoid;line-height:1.35}
+.bet li::before{content:counter(n);color:var(--dim);font-variant-numeric:tabular-nums}
+@media(max-width:900px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:720px){.grid{grid-template-columns:repeat(3,1fr)}.missed ul,.bet{columns:1}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:8px}.years button{padding:0 10px}.set>*,.set select,.say .go{width:100%}.years button{flex:1}#score{border-spacing:2px;font-size:.84rem}#score col:first-child{width:34%}}
+</style>
+</head>
+<body>
+<main>
+<h1>Twenty bets, placed in the past</h1>
+<p>Go back to the end of a past year. Knowing only how many papers had come out by then, bet on the 20 computing topics that will grow most over the next three years.</p>
+<p>The rule used here is about as simple as it gets: bet on whatever grew most over the <em>last</em> three years.</p>
+
+<div class="set">
+<fieldset><legend>Stand at the end of</legend><div class="years" id="years"></div></fieldset>
+<label>Bet on<select id="rule"></select></label>
+</div>
+<div class="say"><div aria-live="polite"><h3 id="head"></h3><p id="line"></p></div><button class="go" id="go" type="button"></button></div>
+<ol class="grid" id="grid"></ol>
+<section class="missed" id="missed" hidden><h3>Winners it didn’t name</h3><ul></ul></section>
+<details><summary>The same as a table</summary><div class="scroll"><table id="table"></table></div></details>
+
+<h2>A trained model didn’t do better</h2>
+<p>Hits out of 20, for six ways to bet. Tap a number to see that list.</p>
+<table id="score"><colgroup><col></colgroup><thead></thead><tbody></tbody></table>
+<p id="verdict"></p>
+
+<h2>What a paper count can’t see</h2>
+<p>At the end of <button class="link" data-y="2020" type="button">2020</button> and again in <button class="link" data-y="2021" type="button">2021</button>, the two bets at the top of the list were about COVID-19. Both topics then lost more than three quarters of their share. A count can’t tell a lasting change from an emergency.</p>
+<p>At the end of 2021 it also passed over “Topic Modeling”, which is where OpenAlex files more papers about large language models than anywhere else. It came 25th, five places too low.</p>
+
+<h2>A bet nobody can check yet</h2>
+<p>The scores above flatter every rule. OpenAlex drew up its list of topics around 2024, when it was already clear which ones had caught on. A bet made today has no such help, so here is one: the rule’s 20 bets for 2028, saved on 26 December 2026.</p>
+<ol class="bet" id="bet"></ol>
+<p class="dim">The papers of 2028 will decide, so the answer comes in 2029. Two of the 20 would be luck.</p>
+
+<h2>How a bet is judged</h2>
+<p>Growth is the change in a topic’s share of all computing papers over three years. A hit is a topic in the fastest-growing tenth. The rules were written down before the results were looked at, and the years 2009 to 2016 were used to build the method, so they aren’t in the score.</p>
+<p>The rule names many of the same topics year after year: its 100 bets cover only <span id="distinct"></span> different ones. Read the five years as one good run, not as five separate proofs.</p>
+<p class="dim">Data: 6.7 million journal articles and conference papers from <a href="https://openalex.org">OpenAlex</a>, counted on 26 December 2026.</p>
+<p><a href="https://github.com/bhav1212/called-it">Code, data and rules</a> · <a href="https://bhaveshjain.com/projects">More projects by Bhavesh Jain</a> · <a href="https://bhaveshjain.com/impressum">Impressum</a> · <a href="https://bhaveshjain.com/datenschutz">Privacy</a></p>
+</main>
+<script>
+const D=/*DATA*/null;
+const RULES={'three-year growth':['What grew most in three years','Three-year growth'],"last year's growth":['What grew most last year',"Last year's growth"],
+ combined:['What a trained model picks','A model trained on all four'],acceleration:['What is speeding up','Speeding up'],biggest:['The biggest topics','Biggest'],smallest:['The smallest topics','Smallest']};
+const $=s=>document.querySelector(s),num=n=>n.toLocaleString('en');
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,b]of Object.entries(p))a==='text'?e.textContent=b:e.setAttribute(a,b);e.append(...k);return e};
+const svg=(t,p)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const[a,b]of Object.entries(p))e.setAttribute(a,b);return e};
+const nth=n=>n+(['th','st','nd','rd'][n%100>10&&n%100<14?0:n%10]||'th');
+const times=x=>(x<10?x.toFixed(1):Math.round(x))+'×';
+const BACK=8,W=160,H=58,PAD=6;
+let year=2017,rule='three-year growth',open=false,cards=[],run=0;
+
+const cut=()=>D.cutoffs[year];
+const at=(topic,y)=>D.topics[topic][1][D.years.indexOf(y)];
+const share=(topic,y)=>at(topic,y)/cut().totals[D.years.indexOf(y)];
+function fate(topic){
+ if(cut().won.includes(topic))return['Hit','var(--hit)'];
+ return cut().times[topic]<1?['Shrank','var(--down)']:['Grew','#8d9588'];
+}
+function card(topic){
+ const pic=svg('svg',{viewBox:`0 0 ${W} ${H}`,'aria-hidden':'true'}),x=y=>PAD+(y-year+BACK)*(W-2*PAD)/(BACK+3);
+ const past=svg('path',{fill:'none',stroke:'var(--ink)','stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'});
+ const next=svg('path',{fill:'none',stroke:fate(topic)[1],'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'});
+ const end=svg('circle',{r:4,fill:fate(topic)[1],stroke:'var(--card)','stroke-width':2}),now=svg('circle',{r:4,fill:'var(--ink)',stroke:'var(--card)','stroke-width':2});
+ const hair=svg('line',{y1:0,y2:H,stroke:'var(--dim)','stroke-width':1,visibility:'hidden'});
+ pic.append(svg('rect',{x:x(year),y:0,width:W-x(year),height:H,rx:3,fill:'var(--next)'}),svg('line',{x1:PAD,x2:W,y1:H-.5,y2:H-.5,stroke:'var(--line)'}),hair,past,next,now,end);
+ const tip=el('div',{class:'tip',hidden:''}),foot=el('div',{class:'foot'});
+ const li=el('li',{},el('h4',{text:D.topics[topic][0]}),pic,foot,tip);
+ const before=Array.from({length:BACK+1},(_,i)=>year-BACK+i),after=[0,1,2,3].map(i=>year+i);
+ const top0=Math.max(...before.map(y=>share(topic,y))),top1=Math.max(top0,...after.map(y=>share(topic,y)));
+ function draw(t){ // t runs from 0 (only the past) to 1 (three years on)
+  const top=top0+(top1-top0)*Math.min(1,t*1.15),h=v=>H-1-(v/top)*(H-PAD-1),pt=y=>`${x(y).toFixed(1)} ${h(share(topic,y)).toFixed(1)}`;
+  past.setAttribute('d','M'+before.map(pt).join('L'));
+  now.setAttribute('cx',x(year));now.setAttribute('cy',h(share(topic,year)));
+  const reach=t*3,whole=Math.floor(reach),path=after.slice(0,whole+1).map(y=>[x(y),h(share(topic,y))]);
+  if(whole<3){const a=share(topic,year+whole),b=share(topic,year+whole+1),f=reach-whole;path.push([x(year+reach),h(a+(b-a)*f)])}
+  next.setAttribute('d','M'+path.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L'));
+  const last=path.at(-1);end.setAttribute('cx',last[0]);end.setAttribute('cy',last[1]);
+  for(const e of[next,end])e.setAttribute('visibility',t>0?'visible':'hidden');
+ }
+ function label(){
+  if(!open)return foot.replaceChildren(el('i',{style:'font-style:normal',text:`${num(at(topic,year))} papers`}));
+  const [word,color]=fate(topic);foot.replaceChildren(el('b',{text:times(cut().times[topic])}),el('span',{style:`--c:${color}`,text:word}));
+ }
+ pic.addEventListener('pointermove',e=>{
+  const r=pic.getBoundingClientRect(),y=Math.max(year-BACK,Math.min(open?year+3:year,Math.round((e.clientX-r.left)/r.width*W/(W-2*PAD)*(BACK+3)-.4)+year-BACK));
+  hair.setAttribute('x1',x(y));hair.setAttribute('x2',x(y));hair.setAttribute('visibility','visible');
+  tip.textContent=`${y}: ${num(at(topic,y))} papers`;tip.hidden=false});
+ pic.addEventListener('pointerleave',()=>{tip.hidden=true;hair.setAttribute('visibility','hidden')});
+ return{li,draw,label};
+}
+function text(){
+ const c=cut(),list=c.order[rule],hits=list.named.filter(t=>c.won.includes(t)).length;
+ $('#go').textContent=open?`Back to ${year}`:`Show me ${year+3}`;
+ $('#head').textContent=open?`${hits} of the 20 were hits`:`It’s the end of ${year}. Here are the 20 bets.`;
+ $('#line').textContent=open?`By ${year+3} they were in the fastest-growing tenth of ${c.candidates} topics. Twenty random names would get ${c.chance.toFixed(0)}. Each number is how many times the topic’s share grew.`
+  :`The lines show each topic’s share of papers so far. The empty part is the next three years.`;
+ const missed=c.won.filter(t=>!list.named.includes(t));
+ $('#missed').hidden=!open;
+ $('#missed ul').replaceChildren(...missed.map(t=>el('li',{},el('b',{text:times(c.times[t])}),el('span',{text:D.topics[t][0]}),el('span',{class:'dim',text:`came ${nth(list.place[t])}`}))));
+ const head=['Topic',`Papers ${year-3}`,`Papers ${year}`,...(open?[`Papers ${year+3}`,'Share grew','Result']:[])];
+ $('#table').replaceChildren(el('thead',{},el('tr',{},...head.map(text=>el('th',{scope:'col',text})))),el('tbody',{},...list.named.map(t=>
+  el('tr',{},...[D.topics[t][0],num(at(t,year-3)),num(at(t,year)),...(open?[num(at(t,year+3)),times(c.times[t]),fate(t)[0]]:[])].map(text=>el('td',{text}))))));
+ document.querySelectorAll('#years button').forEach(b=>b.setAttribute('aria-pressed',+b.textContent===year));
+ $('#rule').value=rule;
+}
+function turn(to){
+ open=to;text();const me=++run,from=to?0:1,start=performance.now(),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ cards.forEach(c=>c.label());
+ (function step(now){
+  if(me!==run)return;
+  const p=still?1:Math.min(1,Math.max(0,now-start)/(to?1100:350)),e=p<.5?2*p*p:1-2*(1-p)*(1-p);
+  cards.forEach(c=>c.draw(from+(to?e:-e)));if(p<1)requestAnimationFrame(step);
+ })(start);
+}
+function deal(show=false){
+ open=false;run++;cards=cut().order[rule].named.map(card);$('#grid').replaceChildren(...cards.map(c=>c.li));
+ cards.forEach(c=>{c.draw(0);c.label()});text();if(show)turn(true);
+}
+function jump(y,r){year=y;rule=r;deal();$('.set').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});turn(true)}
+
+const years=Object.keys(D.cutoffs).map(Number);
+$('#years').append(...years.map(y=>{const b=el('button',{type:'button',text:y});b.onclick=()=>{year=y;deal()};return b}));
+$('#rule').append(...Object.entries(RULES).map(([value,[text]])=>el('option',{value,text})));
+$('#rule').onchange=e=>{rule=e.target.value;deal()};
+$('#go').onclick=()=>turn(!open);
+document.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>jump(+b.dataset.y,'three-year growth'));
+
+const hits=(r,y)=>D.cutoffs[y].order[r].named.filter(t=>D.cutoffs[y].won.includes(t)).length,sum=a=>a.reduce((x,y)=>x+y,0);
+$('#score thead').append(el('tr',{},el('th',{scope:'col'}),...years.map(text=>el('th',{scope:'col',text})),el('th',{scope:'col',text:'All'})));
+$('#score tbody').append(...Object.entries(RULES).map(([r,[,name]])=>el('tr',{},el('th',{scope:'row',text:name}),...years.map(y=>{
+ const n=hits(r,y),b=el('button',{type:'button',text:n,style:`background:color-mix(in oklab,var(--hit) ${Math.min(100,n*6)}%,#fff);color:${n>12?'#fff':'var(--ink)'}`,'aria-label':`${name}, ${y}: ${n} hits. Show this list.`});
+ b.onclick=()=>jump(y,r);return el('td',{},b)}),el('td',{class:'all',text:sum(years.map(y=>hits(r,y)))}))),
+ el('tr',{class:'luck'},el('th',{scope:'row',text:'20 at random'}),...years.map(y=>el('td',{text:D.cutoffs[y].chance.toFixed(0)})),el('td',{class:'all',text:sum(years.map(y=>D.cutoffs[y].chance)).toFixed(0)})));
+const all=r=>sum(years.map(y=>hits(r,y)));
+$('#verdict').textContent=`Betting on three-year growth got ${all('three-year growth')} of 100. A model trained on that, last year's growth, acceleration and size together got ${all('combined')}. Betting on the biggest topics got ${all('biggest')}, about as many as luck.`;
+$('#distinct').textContent=new Set(years.flatMap(y=>D.cutoffs[y].order['three-year growth'].named)).size;
+$('#bet').append(...D.bet.map(t=>el('li',{text:D.topics[t][0]})));
+deal();
+</script>
+</body>
+</html>
